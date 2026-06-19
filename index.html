@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Opening Viber Chat...</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #7360F2, #A580FF);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+}
+
+.container {
+    max-width: 420px;
+    padding: 35px;
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+h1 {
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+p {
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.button {
+    display: inline-block;
+    background: white;
+    color: #7360F2;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.button:hover {
+    transform: scale(1.05);
+}
+
+.note {
+    margin-top: 20px;
+    font-size: 14px;
+    opacity: 0.85;
+}
+</style>
+
+<script>
+window.onload = function () {
+    setTimeout(function () {
+        window.location.href = "viber://chat?number=959771872496";
+    }, 1000);
+};
+</script>
+
+</head>
+<body>
+
+<div class="container">
+    <h1>Opening Viber Chat...</h1>
+
+    <p>
+        You are being connected to our Viber support team.
+    </p>
+
+    <a class="button" href="viber://chat?number=959771872496">
+        Open Viber Chat
+    </a>
+
+    <div class="note">
+        If Viber does not open automatically, tap the button above.
+    </div>
+</div>
+
+</body>
+</html>
